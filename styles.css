@@ -242,6 +242,14 @@ footer { padding: 48px 24px 32px; border-top: 1px solid var(--border); backgroun
 .essay-actions .btn-primary, .essay-actions .btn-secondary { min-height: 44px; padding: 0 18px; font-size: 14px; }
 .essay-link { color: var(--accent); font-size: 14px; font-weight: 600; text-underline-offset: 3px; }
 .pdf-frame { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: color-mix(in srgb, var(--card) 70%, transparent); }
+.pdf-collapse summary { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; border: 1px solid var(--border); border-radius: 10px; font-size: 14px; font-weight: 600; color: var(--accent); cursor: pointer; list-style: none; }
+.pdf-collapse summary::-webkit-details-marker { display: none; }
+.pdf-collapse summary:hover { border-color: var(--accent); }
+.pdf-collapse summary i { font-size: 12px; transition: transform .15s; }
+.pdf-collapse[open] summary { margin-bottom: 12px; }
+.pdf-collapse[open] summary i { transform: rotate(180deg); }
+.pdf-collapse .when-open, .pdf-collapse[open] .when-closed { display: none; }
+.pdf-collapse[open] .when-open { display: inline; }
 .pdf-frame.embedded { height: min(85vh, 900px); }
 .pdf-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
 .pdf-preview { display: block; max-width: 520px; margin: 0 auto; padding: 16px; text-align: center; text-decoration: none; }

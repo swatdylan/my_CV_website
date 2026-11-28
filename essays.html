@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 
@@ -75,13 +75,16 @@
         <a class="btn-secondary" href="https://blog.nus.edu.sg/theredstonejournal/volumes/volume-5/" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Journal website</a>
       </div>
       <p class="essay-note">Official publication, served by The Red Stone. The essay starts on page 7 of the issue PDF (journal page 5).</p>
-      <div class="pdf-frame" data-pdf="https://blog.nus.edu.sg/theredstonejournal/files/2026/03/RS_2026_FINAL.pdf#page=7" data-title="The Red Stone, Volume 5, Issue 1">
-        <a class="journal-cover" href="https://blog.nus.edu.sg/theredstonejournal/files/2026/03/RS_2026_FINAL.pdf#page=7" target="_blank" rel="noopener">
-          <strong>The Red Stone</strong>
-          <small>Volume 5, Issue 1 · Winter 2025</small>
-          <span>Tap to open the official issue (17 MB)</span>
-        </a>
-      </div>
+      <details class="pdf-collapse">
+        <summary><i class="fas fa-chevron-down" aria-hidden="true"></i><span class="when-closed">Show PDF</span><span class="when-open">Hide PDF</span></summary>
+        <div class="pdf-frame" data-pdf="https://blog.nus.edu.sg/theredstonejournal/files/2026/03/RS_2026_FINAL.pdf#page=7" data-title="The Red Stone, Volume 5, Issue 1">
+          <a class="journal-cover" href="https://blog.nus.edu.sg/theredstonejournal/files/2026/03/RS_2026_FINAL.pdf#page=7" target="_blank" rel="noopener">
+            <strong>The Red Stone</strong>
+            <small>Volume 5, Issue 1 · Winter 2025</small>
+            <span>Tap to open the official issue (17 MB)</span>
+          </a>
+        </div>
+      </details>
     </article>
     <article class="project-card essay-card" id="paradox-of-confirmation">
       <div class="project-header">
@@ -98,12 +101,15 @@
         <a class="btn-secondary" href="essays/on-the-paradox-of-confirmation.pdf" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Open PDF</a>
         <a class="btn-secondary" href="essays/on-the-paradox-of-confirmation.pdf" download><i class="fas fa-download"></i> Download</a>
       </div>
-      <div class="pdf-frame" data-pdf="essays/on-the-paradox-of-confirmation.pdf" data-title="On the Paradox of Confirmation">
-        <a class="pdf-preview" href="essays/on-the-paradox-of-confirmation.pdf" target="_blank" rel="noopener">
-          <img src="essays/on-the-paradox-of-confirmation.png" alt="First page of On the Paradox of Confirmation" loading="lazy">
-          <span>Tap to read the full PDF</span>
-        </a>
-      </div>
+      <details class="pdf-collapse">
+        <summary><i class="fas fa-chevron-down" aria-hidden="true"></i><span class="when-closed">Show PDF</span><span class="when-open">Hide PDF</span></summary>
+        <div class="pdf-frame" data-pdf="essays/on-the-paradox-of-confirmation.pdf" data-title="On the Paradox of Confirmation">
+          <a class="pdf-preview" href="essays/on-the-paradox-of-confirmation.pdf" target="_blank" rel="noopener">
+            <img src="essays/on-the-paradox-of-confirmation.png" alt="First page of On the Paradox of Confirmation" loading="lazy">
+            <span>Tap to read the full PDF</span>
+          </a>
+        </div>
+      </details>
     </article>
   </div>
 
@@ -291,7 +297,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 Dylan Ang Kai Hao · Quantitative Researcher</span>
+    <span>© 2026 Dylan Ang Kai Hao · Quantitative Researcher &amp; Philosopher of Mind and Technology</span>
     <span>Built with care · v 2.0</span>
   </div>
 </footer>
@@ -299,6 +305,6 @@
 <script src="script.js?v=3"></script>
 <script src="theme.js"></script>
 <script src="ocean.js"></script>
-<script src="essays.js?v=5"></script>
+<script src="essays.js?v=6"></script>
 </body>
 </html>
