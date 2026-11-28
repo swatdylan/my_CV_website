@@ -83,7 +83,27 @@ def range_start_index_fixed(dates, last_date, days):
     return idx
 
 
+def verify_without_charts(index_html):
+    """The performance charts were replaced by the ApolloAlpha card (Nov 2026)."""
+    script = load_text("script.js")
+    check("no leftover performance data in script.js", "EQUITY_" not in script and "perfData" not in script)
+    check("Chart.js is no longer loaded", "chart.umd" not in index_html)
+    ids = set(re.findall(r'\bid="([^"]+)"', index_html))
+    missing = [a for a in re.findall(r'href="#([^"]+)"', index_html) if a not in ids]
+    check("every in-page link on the home page has a target", not missing, str(missing))
+    files = [f for f in re.findall(r'<img[^>]+src="([^"]+)"', index_html) if not f.startswith("http")]
+    check("every local image on the home page exists",
+          all(os.path.exists(os.path.join(SITE_DIR, f)) for f in files), str(files))
+    if failures:
+        print(f"RESULT: {len(failures)} FAILURE(S) -- fix before pushing.")
+        sys.exit(1)
+    print("RESULT: all checks passed.")
+    sys.exit(0)
+
+
 def main():
+    if "optionsReturnChart" not in load_text("index.html"):
+        verify_without_charts(load_text("index.html"))
     print("=" * 70)
     print("1. EQUITY CURVE ARRAYS")
     print("=" * 70)

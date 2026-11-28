@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -72,195 +72,34 @@
   </div>
 </section>
 
-<!-- EXPERIENCE / RESEARCH -->
+<!-- RESEARCH PROJECT -->
 <section id="experience" class="section">
   <div class="section-header reveal-on-scroll">
     <div>
-      <div class="section-num"><span><b>01</b>Research experience</span></div>
-      <h2 class="section-title">Research <span class="gradient-text">Portfolio</span></h2>
+      <div class="section-num"><span><b>01</b>Research project</span></div>
+      <h2 class="section-title">Apollo<span class="gradient-text">Alpha</span></h2>
     </div>
-    <p class="section-kicker">Quantitative intelligence, ML systems, and market-neutral options architecture — built with statistical rigor.</p>
+    <p class="section-kicker">Our research project: weekly probabilities for last week’s high and low.</p>
   </div>
 
   <div class="container-inner">
-
-    <!-- TQQQ -->
-    <article class="project-card reveal-on-scroll">
-      <div class="card-header">
-        <div>
-          <span class="category-tag">ML RISK SYSTEM</span>
-          <h3 class="role">TQQQ Market Regime Analysis &amp; Risk Mitigation System</h3>
-        </div>
-        <span class="project-date mono">OCT 2025 – PRESENT</span>
-      </div>
-      <h4 class="company">Advanced Quantitative Risk Modeling</h4>
-      <p class="project-desc">A robust machine learning architecture designed for high-precision detection of significant market volatility events within the TQQQ equity structure. Utilizing ATR-normalized metrics and macro-volatility indices, the system generates high-integrity signals to inform tactical risk management and capital allocation strategies.</p>
-      <div class="tag-chips">
-        <span class="tag-chip">Walk-Forward Out-Of-Sample (OOS)</span>
-        <span class="tag-chip">Expanding Window Architecture</span>
-        <span class="tag-chip">XGBoost Classification</span>
-        <span class="tag-chip">Minimal Feature Complexity</span>
-      </div>
-
-      <div class="metrics-label">Out-Of-Sample Performance Validation (537 Weeks)</div>
-      <div class="metrics-grid">
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-cyan">0.767</span>
-          <span class="mini-stat-label">ROC AUC</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">72%</span>
-          <span class="mini-stat-label">Accuracy</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono">0.191</span>
-          <span class="mini-stat-label">Brier Score</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">69%</span>
-          <span class="mini-stat-label">Breach Precision</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">74%</span>
-          <span class="mini-stat-label">Hold Reliability</span>
-        </div>
-      </div>
-
-      <div class="charts-row">
-        <div class="chart-wrapper roc-chart-wrapper">
-          <canvas id="rocCurveChart"></canvas>
-        </div>
-        <div class="chart-wrapper pentagon-chart-wrapper">
-          <canvas id="tqqqPerformanceChart"></canvas>
-        </div>
-        <p class="chart-foot mono">* Brier Score axis shows (1 − score); lower raw score = better performance</p>
-      </div>
-    </article>
-
-    <!-- Options Alpha -->
-    <article class="project-card reveal-on-scroll">
-      <div class="card-header">
-        <div>
-          <span class="category-tag purple">OPTIONS ALPHA</span>
-          <h3 class="role">Market-Neutral Options Alpha Strategy</h3>
-        </div>
-        <span class="project-date mono">APR 2025 – PRESENT</span>
-      </div>
-      <h4 class="company">Systematic Delta-Neutral Options Architecture</h4>
-      <p class="project-desc">A sophisticated market-neutral options architecture engineered for consistent yield generation regardless of broad market direction. By maintaining a strict delta-neutral profile and leveraging volatility harvesting techniques, the strategy provides a high-integrity, zero-beta return stream that is decoupled from equity market volatility.</p>
-      <div class="tag-chips">
-        <span class="tag-chip">Delta-Neutral</span>
-        <span class="tag-chip">Vega/Gamma Scalping</span>
-        <span class="tag-chip">Market-Neutral Alpha</span>
-        <span class="tag-chip">Systematic Risk Hedging</span>
-      </div>
-
-      <div class="metrics-label">Strategy Yield Analysis</div>
-      <div class="metrics-grid">
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">+59.74%</span>
-          <span class="mini-stat-label">Since Inception (2025 Apr)</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">+31.72%</span>
-          <span class="mini-stat-label">YTD Return (2026)</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">+43.38%</span>
-          <span class="mini-stat-label">1-Year Return</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">+41.56%</span>
-          <span class="mini-stat-label">Avg Annual Return (Simple)</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">5.05</span>
-          <span class="mini-stat-label">Annual Sharpe (rf=3.7%)</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">76</span>
-          <span class="mini-stat-label">Calendar Weeks</span>
-        </div>
-        <div class="mini-stat-card">
-          <span class="mini-stat-value mono accent-teal">-0.08</span>
-          <span class="mini-stat-label">Beta vs S&amp;P 500 (weekly)</span>
-        </div>
-      </div>
-
-      <div class="terminal-container">
-        <div class="terminal-header">
-          <span class="terminal-dot red"></span>
-          <span class="terminal-dot yellow"></span>
-          <span class="terminal-dot green"></span>
-          <span class="terminal-title mono">monthly_performance.log</span>
-        </div>
-        <table class="terminal-table mono">
-          <thead>
-            <tr>
-              <th>MONTH</th>
-              <th>PERFORMANCE</th>
-              <th>CUMULATIVE</th>
-            </tr>
-          </thead>
-          <tbody id="performance-body"></tbody>
-        </table>
-      </div>
-
-      <div class="equity-explorer">
-        <div class="equity-header">
-          <div class="equity-headline">
-            <span class="equity-value mono" id="equityHeadlineValue">+59.74%</span>
-            <span class="equity-sublabel mono" id="equityHeadlineLabel">all time</span>
-          </div>
-          <div class="range-tabs mono" id="rangeTabs">
-            <button type="button" class="range-tab" data-range="1M">1M</button>
-            <button type="button" class="range-tab" data-range="3M">3M</button>
-            <button type="button" class="range-tab" data-range="6M">6M</button>
-            <button type="button" class="range-tab" data-range="YTD">YTD</button>
-            <button type="button" class="range-tab" data-range="1Y">1Y</button>
-            <button type="button" class="range-tab active" data-range="ALL">ALL</button>
-          </div>
-        </div>
-        <div class="chart-wrapper chart-wrapper-tall">
-          <div class="chart-legend-scrub mono" id="chartLegendScrub">
-            <span class="legend-item"><i class="scrub-dot strategy"></i>Strategy <b id="scrubStrat"></b></span>
-            <span class="legend-item"><i class="scrub-dot benchmark"></i>S&amp;P 500 <b id="scrubSpx"></b></span>
-          </div>
-          <div class="chart-canvas-area">
-            <canvas id="optionsReturnChart"></canvas>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Publication + NS side-by-side -->
-    <div class="dual-grid">
-      <article class="project-card pub-card reveal-on-scroll">
-        <div class="project-header">
-          <span class="category-tag teal">PUBLISHED</span>
-          <span class="project-date mono">WINTER 2025</span>
-        </div>
-        <h3 class="project-title">"Synthetic Synapses and Virtual Minds: Challenging the Biological Necessity of Consciousness"</h3>
-        <p class="text-secondary">The Red Stone Journal: An Undergraduate Journal of NUS Philosophy, Vol. 5(1)</p>
-        <p class="text-secondary" style="margin-top:12px"><a href="essays.html#synthetic-synapses">Read the essay &rarr;</a> &nbsp;·&nbsp; <a href="https://blog.nus.edu.sg/theredstonejournal/volumes/volume-5/" target="_blank" rel="noopener">Journal issue &rarr;</a></p>
-      </article>
-
-      <article class="project-card reveal-on-scroll">
-        <div class="project-header">
-          <span class="category-tag teal">DATA ANALYTICS</span>
-          <span class="project-date mono">JAN 2020 – AUG 2021</span>
-        </div>
-        <h3 class="project-title">Data &amp; Administrative Analytics</h3>
-        <p class="company">Singapore Armed Forces (National Service)</p>
-        <p class="project-desc">Managed and validated large-scale administrative datasets with 100% accuracy requirements for senior leadership reporting. Built Excel VBA automation pipelines replacing manual workflows.</p>
+    <article class="project-card apollo-card reveal-on-scroll">
+      <a class="apollo-thumb" href="https://apolloalpha.app" target="_blank" rel="noopener">
+        <img src="assets/apolloalpha-home.jpg" width="1440" height="900" alt="The ApolloAlpha website home page" loading="lazy">
+      </a>
+      <div class="apollo-body">
+        <h3 class="project-title">Will price reach last week’s high or low?</h3>
+        <p class="project-desc">ApolloAlpha uses machine learning models to estimate the probability that a market’s price reaches last week’s high, or last week’s low, during the week ahead, across 160+ markets.</p>
+        <p class="project-desc">Each market’s forecasts can be compared with the historical record, including the calls that were wrong.</p>
         <div class="tag-chips">
-          <span class="tag-chip">100% Accuracy SLA</span>
-          <span class="tag-chip">Excel VBA</span>
-          <span class="tag-chip">Process Automation</span>
+          <span class="tag-chip">Weekly Probabilities</span>
+          <span class="tag-chip">Public Track Record</span>
+          <span class="tag-chip">160+ Markets</span>
         </div>
-      </article>
-    </div>
-
+        <a class="btn-primary apollo-link" href="https://apolloalpha.app" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> Visit apolloalpha.app</a>
+        <p class="apollo-note">Statistical model output for research, not financial advice.</p>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -427,8 +266,7 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.js"></script>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 <script src="theme.js"></script>
 <script src="ocean.js"></script>
 </body>
