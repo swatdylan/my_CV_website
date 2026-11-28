@@ -1,3 +1,16 @@
+// A link to one essay (essays.html#its-id) opens that card.
+(() => {
+    const openLinked = () => {
+        const card = document.getElementById(location.hash.slice(1));
+        const fold = card && card.querySelector('.essay-fold');
+        if (!fold || !card.classList.contains('essay-card')) return;
+        fold.open = true;
+        card.scrollIntoView();
+    };
+    window.addEventListener('hashchange', openLinked);
+    openLinked();
+})();
+
 // Each PDF sits in a collapsed section. When it is first opened on a desktop with a mouse or trackpad,
 // show the PDF inline so it can be scrolled. Phones and tablets keep the first-page preview,
 // because their browsers show only one page or nothing.

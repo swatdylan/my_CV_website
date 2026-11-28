@@ -237,6 +237,22 @@ footer { padding: 48px 24px 32px; border-top: 1px solid var(--border); backgroun
 .essays-page { padding-top: 96px; min-height: 80vh; }
 .nav-links a.current { color: var(--foreground); box-shadow: inset 0 -2px 0 var(--bull); }
 .essay-card { scroll-margin-top: 80px; }
+.project-card.essay-card { padding: 0; margin-bottom: 12px; }
+.essay-fold > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; align-items: center; padding: 20px 32px; cursor: pointer; list-style: none; border-radius: inherit; }
+.essay-fold > summary::-webkit-details-marker { display: none; }
+.essay-fold > summary > .project-header, .essay-fold > summary > .project-title { grid-column: 1; }
+.essay-fold > summary > .project-header { margin-bottom: 10px; }
+.essay-fold > summary .category-tag { margin-bottom: 0; }
+.essay-fold > summary > .project-title { margin: 0; }
+.essay-chevron { grid-column: 2; grid-row: 1 / span 2; font-size: 14px; color: var(--accent); transition: transform .15s; }
+.essay-fold[open] .essay-chevron { transform: rotate(180deg); }
+.essay-card .essay-fold > :not(summary) { margin-left: 32px; margin-right: 32px; }
+.essay-card .essay-fold > :last-child { margin-bottom: 24px; }
+@media (max-width: 640px) {
+  .essay-fold > summary { padding: 16px 20px; }
+  .essay-card .essay-fold > :not(summary) { margin-left: 20px; margin-right: 20px; }
+  .essay-card .essay-fold > :last-child { margin-bottom: 20px; }
+}
 .essay-card .metrics-label { margin: 16px 0 6px; }
 .essay-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 20px; }
 .essay-actions .btn-primary, .essay-actions .btn-secondary { min-height: 44px; padding: 0 18px; font-size: 14px; }
